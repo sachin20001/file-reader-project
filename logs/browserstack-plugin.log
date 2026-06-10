@@ -1,0 +1,84 @@
+18:45:06.978 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+18:45:06.982 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+18:46:49.028 [ApplicationImpl pooled thread 38] INFO  c.b.s.l.BrowserStackRunExtension - application
+18:46:49.028 [ApplicationImpl pooled thread 38] INFO  com.browserstack.sdk.utils.Helpers - null
+18:46:57.313 [ApplicationImpl pooled thread 42] INFO  c.b.s.l.BrowserStackRunExtension - application
+18:46:57.313 [ApplicationImpl pooled thread 42] INFO  com.browserstack.sdk.utils.Helpers - null
+19:32:47.107 [ApplicationImpl pooled thread 84] INFO  c.b.s.l.BrowserStackRunExtension - application
+19:32:47.108 [ApplicationImpl pooled thread 84] INFO  com.browserstack.sdk.utils.Helpers - null
+19:34:03.347 [ApplicationImpl pooled thread 93] INFO  c.b.s.l.BrowserStackRunExtension - application
+19:34:03.347 [ApplicationImpl pooled thread 93] INFO  com.browserstack.sdk.utils.Helpers - null
+19:38:19.064 [ApplicationImpl pooled thread 95] INFO  c.b.s.l.BrowserStackRunExtension - application
+19:38:19.065 [ApplicationImpl pooled thread 95] INFO  com.browserstack.sdk.utils.Helpers - null
+19:45:57.738 [ApplicationImpl pooled thread 104] INFO  c.b.s.l.BrowserStackRunExtension - application
+19:45:57.739 [ApplicationImpl pooled thread 104] INFO  com.browserstack.sdk.utils.Helpers - null
+19:47:21.022 [ApplicationImpl pooled thread 103] INFO  c.b.s.l.BrowserStackRunExtension - application
+19:47:21.022 [ApplicationImpl pooled thread 103] INFO  com.browserstack.sdk.utils.Helpers - null
+19:50:25.753 [ApplicationImpl pooled thread 108] INFO  c.b.s.l.BrowserStackRunExtension - application
+19:50:25.753 [ApplicationImpl pooled thread 108] INFO  com.browserstack.sdk.utils.Helpers - null
+19:57:14.963 [ApplicationImpl pooled thread 111] INFO  c.b.s.l.BrowserStackRunExtension - application
+19:57:14.963 [ApplicationImpl pooled thread 111] INFO  com.browserstack.sdk.utils.Helpers - null
+19:57:41.375 [ApplicationImpl pooled thread 111] INFO  c.b.s.l.BrowserStackRunExtension - application
+19:57:41.376 [ApplicationImpl pooled thread 111] INFO  com.browserstack.sdk.utils.Helpers - null
+19:58:24.297 [ApplicationImpl pooled thread 113] INFO  c.b.s.l.BrowserStackRunExtension - application
+19:58:24.298 [ApplicationImpl pooled thread 113] INFO  com.browserstack.sdk.utils.Helpers - null
+20:07:23.278 [ApplicationImpl pooled thread 118] INFO  c.b.s.l.BrowserStackRunExtension - application
+20:07:23.278 [ApplicationImpl pooled thread 118] INFO  com.browserstack.sdk.utils.Helpers - null
+20:07:55.844 [ApplicationImpl pooled thread 116] INFO  c.b.s.l.BrowserStackRunExtension - application
+20:07:55.845 [ApplicationImpl pooled thread 116] INFO  com.browserstack.sdk.utils.Helpers - null
+20:20:25.368 [ApplicationImpl pooled thread 118] INFO  c.b.s.l.BrowserStackRunExtension - application
+20:20:25.370 [ApplicationImpl pooled thread 118] INFO  com.browserstack.sdk.utils.Helpers - null
+20:24:03.106 [ApplicationImpl pooled thread 127] INFO  c.b.s.l.BrowserStackRunExtension - application
+20:24:03.107 [ApplicationImpl pooled thread 127] INFO  com.browserstack.sdk.utils.Helpers - null
+20:24:17.084 [ApplicationImpl pooled thread 126] INFO  c.b.s.l.BrowserStackRunExtension - application
+20:24:17.084 [ApplicationImpl pooled thread 126] INFO  com.browserstack.sdk.utils.Helpers - null
+23:52:32.771 [ApplicationImpl pooled thread 194] INFO  c.b.s.l.BrowserStackRunExtension - testng
+23:52:32.771 [ApplicationImpl pooled thread 194] INFO  com.browserstack.sdk.utils.Helpers - null
+23:52:32.774 [ApplicationImpl pooled thread 194] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null
+23:58:52.284 [ApplicationImpl pooled thread 194] INFO  c.b.s.l.BrowserStackRunExtension - testng
+23:58:52.285 [ApplicationImpl pooled thread 194] INFO  com.browserstack.sdk.utils.Helpers - null
+23:58:52.289 [ApplicationImpl pooled thread 194] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null
+23:59:33.293 [ApplicationImpl pooled thread 203] INFO  c.b.s.l.BrowserStackRunExtension - testng
+23:59:33.293 [ApplicationImpl pooled thread 203] INFO  com.browserstack.sdk.utils.Helpers - null
+23:59:33.298 [ApplicationImpl pooled thread 203] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null
+00:01:55.257 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+00:01:55.257 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+00:03:55.505 [ApplicationImpl pooled thread 213] INFO  c.b.s.l.BrowserStackRunExtension - testng
+00:03:55.505 [ApplicationImpl pooled thread 213] INFO  com.browserstack.sdk.utils.Helpers - null
+00:03:55.510 [ApplicationImpl pooled thread 213] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null
+00:08:24.650 [ApplicationImpl pooled thread 218] INFO  c.b.s.l.BrowserStackRunExtension - testng
+00:08:24.650 [ApplicationImpl pooled thread 218] INFO  com.browserstack.sdk.utils.Helpers - null
+00:08:24.655 [ApplicationImpl pooled thread 218] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null
+00:08:59.956 [ApplicationImpl pooled thread 215] INFO  c.b.s.l.BrowserStackRunExtension - testng
+00:08:59.956 [ApplicationImpl pooled thread 215] INFO  com.browserstack.sdk.utils.Helpers - null
+00:08:59.959 [ApplicationImpl pooled thread 215] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null
+00:09:33.226 [ApplicationImpl pooled thread 215] INFO  c.b.s.l.BrowserStackRunExtension - testng
+00:09:33.226 [ApplicationImpl pooled thread 215] INFO  com.browserstack.sdk.utils.Helpers - null
+00:09:33.229 [ApplicationImpl pooled thread 215] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null
+00:25:58.704 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+00:25:58.706 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+00:26:23.032 [ApplicationImpl pooled thread 19] INFO  c.b.s.l.BrowserStackRunExtension - testng
+00:26:23.032 [ApplicationImpl pooled thread 19] INFO  com.browserstack.sdk.utils.Helpers - null
+00:26:23.035 [ApplicationImpl pooled thread 19] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null
+00:26:46.425 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+00:26:46.425 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+00:26:46.837 [ApplicationImpl pooled thread 20] INFO  c.b.s.l.BrowserStackRunExtension - testng
+00:26:46.837 [ApplicationImpl pooled thread 20] INFO  com.browserstack.sdk.utils.Helpers - null
+00:26:46.841 [ApplicationImpl pooled thread 20] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null
+00:26:58.470 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+00:26:58.471 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+00:27:50.408 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+00:27:50.408 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+00:28:12.511 [ApplicationImpl pooled thread 19] INFO  c.b.s.l.BrowserStackRunExtension - testng
+00:28:12.511 [ApplicationImpl pooled thread 19] INFO  com.browserstack.sdk.utils.Helpers - null
+00:28:12.515 [ApplicationImpl pooled thread 19] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null
+00:34:16.266 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+00:34:16.267 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+00:38:25.863 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+00:38:25.863 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+00:40:23.574 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+00:40:23.574 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+00:41:57.879 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+00:41:57.879 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+00:43:20.623 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+00:43:20.623 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
